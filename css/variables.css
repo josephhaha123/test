@@ -1,0 +1,40 @@
+/* css/variables.css */
+:root {
+  /* 主色系 */
+  --primary-blue: #5B9BD5;        /* 活潑藍 */
+  --primary-blue-light: #A3C9E8;  /* 淺藍 (Hover 用) */
+  --primary-blue-dark: #3A7EBA;   /* 深藍 (按鈕按下) */
+
+  /* 中性色 */
+  --white: #FFFFFF;
+  --background-light: #FBFBFB;
+  --background-gray: #F5F5F5;
+  --text-dark: #333333;
+  --text-medium: #666666;
+  --text-light: #999999;
+  --border-color: #E0E0E0;
+
+  /* 功能色 */
+  --success: #4CAF50;
+  --error: #F44336;
+  --warning: #FF9800;
+
+  /* 佈局 */
+  --max-width: 1200px;
+  --header-height: 80px;
+
+  /* 陰影 */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 36px rgba(0, 0, 0, 0.12);
+  
+  /* 圓角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* 過渡效果 */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+}

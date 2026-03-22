@@ -1,0 +1,13 @@
+# 开发文档（不需要部署）
+openspec.md
+changelog.md
+README.md
+
+# 系统文件
+.DS_Store
+.vscode/
+.idea/
+
+# 临时文件
+*.log
+*.tmp

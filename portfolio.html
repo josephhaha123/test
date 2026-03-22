@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>活動作品 | EduExperience 教育體驗講師</title>
+    <meta name="description" content="過往舉辦的教育營隊、工作坊與講座案例精選。">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .page-header { padding: calc(var(--header-height) + 80px) 0 60px; text-align: center; background-color: var(--background-gray); }
+        .tag { display: inline-block; padding: 4px 12px; background: var(--background-gray); border-radius: 20px; font-size: 0.8rem; font-weight: 500; margin-right: 8px; margin-bottom: 8px; color: var(--primary-blue); border: 1px solid var(--border-color); }
+        .info-list { margin: 16px 0; font-size: 0.9rem; color: var(--text-medium); line-height: 1.8; }
+        .info-list strong { color: var(--text-dark); }
+        
+        /* Modal Styles */
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.6); backdrop-filter: blur(4px); opacity: 0; transition: opacity var(--transition-normal); }
+        .modal.show { display: block; opacity: 1; }
+        .modal-content { background-color: var(--white); margin: 40px auto; padding: 40px; width: 90%; max-width: 800px; border-radius: var(--radius-lg); position: relative; transform: translateY(-20px); transition: transform var(--transition-normal); }
+        .modal.show .modal-content { transform: translateY(0); }
+        .close-btn { color: var(--text-light); position: absolute; top: 20px; right: 28px; font-size: 32px; font-weight: bold; cursor: pointer; transition: color 0.2s; }
+        .close-btn:hover { color: var(--text-dark); }
+        .modal-img { width: 100%; border-radius: var(--radius-md); margin-bottom: 24px; max-height: 400px; object-fit: cover; }
+        .testimonial { background: var(--background-gray); padding: 24px; border-radius: var(--radius-md); font-style: italic; position: relative; margin-top: 32px; }
+        .testimonial::before { content: '“'; font-size: 60px; color: var(--primary-blue-light); position: absolute; top: 10px; left: 16px; font-family: sans-serif; opacity: 0.5; line-height: 1; }
+        .testimonial p { position: relative; z-index: 1; margin-left: 20px; }
+        .testimonial-author { text-align: right; font-size: 0.9rem; color: var(--text-medium); margin-top: 12px; font-style: normal; font-weight: 500; }
+        
+        @media (max-width: 768px) {
+            .modal-content { padding: 24px; margin: 20px auto; width: 95%; }
+            .close-btn { top: 10px; right: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">EduExperience</a>
+            <div class="hamburger" id="hamburger">☰</div>
+            <nav class="nav-menu" id="nav-menu">
+                <div class="nav-links">
+                    <a href="index.html">首頁</a>
+                    <a href="about.html">關於我</a>
+                    <a href="portfolio.html" class="active">活動作品</a>
+                    <a href="contact.html">聯絡我</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header slide-in">
+        <div class="container">
+            <h1 class="text-4xl font-bold mb-4">精選活動案例</h1>
+            <p class="text-lg text-medium max-w-2xl mx-auto">過去幾年間，我為全台超過 20 所學校、機構打造獨特的體驗式學習。以下是部分代表作品。</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="grid-2">
+                <!-- Project 1 -->
+                <div class="card slide-in">
+                    <img src="images/portfolio/camp1.jpg" alt="青年領袖培力營" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="mb-3">
+                            <span class="tag">營隊</span>
+                            <span class="tag">高中生</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">青年領袖培力營</h3>
+                        <div class="info-list">
+                            <p><strong>時間：</strong> 2025 年 7 月</p>
+                            <p><strong>對象：</strong> 高中生 (約 60 人)</p>
+                            <p><strong>合作：</strong> 某某青年發展協會</p>
+                        </div>
+                        <p class="text-medium text-sm mb-6">三天兩夜的沉浸式體驗，培養高中生團隊協作能力，結合實地考察與專案發表，學生反應熱烈。</p>
+                        <button class="btn btn-primary w-full open-modal" data-id="1">查看詳情</button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card slide-in">
+                    <img src="images/portfolio/camp1.jpg" alt="設計思考與創新工作坊" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="mb-3">
+                            <span class="tag">工作坊</span>
+                            <span class="tag">大學生</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">設計思考與創新工作坊</h3>
+                        <div class="info-list">
+                            <p><strong>時間：</strong> 2025 年 10 月</p>
+                            <p><strong>對象：</strong> 大學生 (約 40 人)</p>
+                            <p><strong>合作：</strong> 某國立大學創新育成中心</p>
+                        </div>
+                        <p class="text-medium text-sm mb-6">帶領學生用創新工具解決校園問題，實踐做中學的理念，引導式收斂產出驚人且具可行性的方案。</p>
+                        <button class="btn btn-primary w-full open-modal" data-id="2">查看詳情</button>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="card slide-in">
+                    <img src="images/portfolio/camp1.jpg" alt="未來探索生涯講座" class="w-full h-48 object-cover" style="filter: hue-rotate(30deg);">
+                    <div class="p-6">
+                        <div class="mb-3">
+                            <span class="tag">講座</span>
+                            <span class="tag">高中職</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">未來探索生涯講座</h3>
+                        <div class="info-list">
+                            <p><strong>時間：</strong> 2024 年 11 月</p>
+                            <p><strong>對象：</strong> 高中全校師生 (約 800 人)</p>
+                            <p><strong>合作：</strong> 某市立高級中學</p>
+                        </div>
+                        <p class="text-medium text-sm mb-6">以自身經歷為引，帶入多種框架工具，協助高中生盤點個人熱情與能力交集，打破傳統升學迷思。</p>
+                        <button class="btn btn-primary w-full open-modal" data-id="3">查看詳情</button>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="card slide-in">
+                    <img src="images/portfolio/camp1.jpg" alt="跨界素養溝通表達營" class="w-full h-48 object-cover" style="filter: grayscale(20%) sepia(10%);">
+                    <div class="p-6">
+                        <div class="mb-3">
+                            <span class="tag">營隊</span>
+                            <span class="tag">國中生</span>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">跨界素養溝通表達營</h3>
+                        <div class="info-list">
+                            <p><strong>時間：</strong> 2024 年 8 月</p>
+                            <p><strong>對象：</strong> 國中生 (約 50 人)</p>
+                            <p><strong>合作：</strong> 某教育基金會</p>
+                        </div>
+                        <p class="text-medium text-sm mb-6">為期四天的表達訓練，從戲劇遊戲到即興演說，幫助內向孩子尋找自己的聲音，建立上台的自信與台風。</p>
+                        <button class="btn btn-primary w-full open-modal" data-id="4">查看詳情</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modalBody">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-social">
+                <a href="#">IG</a>
+                <a href="#">Be</a>
+            </div>
+            <p class="footer-copy">© 2026 EduExperience. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script>
+        // Modal Logic
+        const modal = document.getElementById("projectModal");
+        const modalBody = document.getElementById("modalBody");
+        const openBtns = document.querySelectorAll(".open-modal");
+        const closeBtn = document.querySelector(".close-btn");
+
+        // Mock Data for popup
+        const projectsData = {
+            "1": {
+                title: "青年領袖培力營",
+                img: "images/portfolio/camp1.jpg",
+                desc: "本次營隊旨在提升高中生的領導力與團隊協作能力。三天兩夜的過程中，我們設計了戶外挑戰、情境模擬與社會議題專題發表。活動中，學生展現了極大的韌性，並在最後一天的專案發表中，提出了對在地社區問題的具體解方。",
+                testimonial: "「這次活動讓我重新思考未來的方向，講師帶領的方式很有啟發性！這是我參加過最充實的營隊。」",
+                author: "某中學 二年級學生"
+            },
+            "2": {
+                title: "設計思考與創新工作坊",
+                img: "images/portfolio/camp1.jpg",
+                desc: "與國立大學創新育成中心合作，為40位跨科系大學生舉辦單日密集工作坊。我們使用了同理心訪談、痛點收斂與快速原型製作工具，最終產出6個針對校園永續發展的創意方案，並獲得評審教授高度讚賞。",
+                testimonial: "「第一次知道企劃不僅是寫企劃書，而是要動手做、去測試。講師非常有耐心，引導我們跳脫舒適圈。」",
+                author: "某大學 管理學院學生"
+            },
+            "3": {
+                title: "未來探索生涯講座",
+                img: "images/portfolio/camp1.jpg",
+                desc: "面對800位高一新生，這不僅是一場單向的演講，更是一場大型互動體驗。透過「生涯價值觀拍賣會」的遊戲環節，許多學生首次認真審視自己對未來的期望，並理解做選擇的機會成本。",
+                testimonial: "「整場演講完全沒有睡意！講師的故事很真實，讓我不再對選組感到迷惘，而是充滿期待。」",
+                author: "高一新生"
+            },
+            "4": {
+                title: "跨界素養溝通表達營",
+                img: "images/portfolio/camp1.jpg",
+                desc: "此計畫針對缺乏自信的國中生設計。課程涵蓋肢體開發、聲音表情訓練及說故事技巧。最讓我們感動的是，原本不敢直視他人的學員，在結業式能夠穩健地在台上分享自己的學習收穫。",
+                testimonial: "「看見孩子在短短四天上台散發的光芒，身為家長真的很感動，謝謝講師的用心陪伴。」",
+                author: "家長回饋"
+            }
+        };
+
+        openBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const id = this.getAttribute('data-id');
+                const data = projectsData[id];
+                
+                if(data) {
+                    modalBody.innerHTML = `
+                        <h2 class="text-2xl font-bold mb-4 text-primary">${data.title}</h2>
+                        <img src="${data.img}" class="modal-img" alt="${data.title}">
+                        <h3 class="font-bold text-lg mb-2">活動回顧</h3>
+                        <p class="text-medium mb-6">${data.desc}</p>
+                        <div class="testimonial">
+                            <p>${data.testimonial}</p>
+                            <div class="testimonial-author">—— ${data.author}</div>
+                        </div>
+                    `;
+                    modal.classList.add('show');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.classList.remove('show');
+            document.body.style.overflow = 'auto';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('show');
+                document.body.style.overflow = 'auto';
+            }
+        });
+    </script>
+</body>
+</html>

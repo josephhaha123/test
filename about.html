@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於我 | EduExperience 教育體驗講師</title>
+    <meta name="description" content="了解我的背景故事與教學理念。為什麼成為教育體驗講師，以及我深信的價值。">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .about-header { padding-top: calc(var(--header-height) + 80px); padding-bottom: 80px; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center; }
+        .profile-img { border-radius: var(--radius-lg); width: 100%; max-width: 500px; margin: 0 auto; box-shadow: var(--shadow-lg); }
+        .timeline-item { position: relative; padding-left: 30px; margin-bottom: 30px; }
+        .timeline-item::before { content: ''; position: absolute; left: 0; top: 8px; width: 12px; height: 12px; border-radius: 50%; background-color: var(--primary-blue); }
+        .timeline-item::after { content: ''; position: absolute; left: 5px; top: 20px; bottom: -30px; width: 2px; background-color: var(--border-color); }
+        .timeline-item:last-child::after { display: none; }
+        @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
+    </style>
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">EduExperience</a>
+            <div class="hamburger" id="hamburger">☰</div>
+            <nav class="nav-menu" id="nav-menu">
+                <div class="nav-links">
+                    <a href="index.html">首頁</a>
+                    <a href="about.html" class="active">關於我</a>
+                    <a href="portfolio.html">活動作品</a>
+                    <a href="contact.html">聯絡我</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-header">
+        <div class="container">
+            <div class="about-grid slide-in">
+                <div>
+                    <img src="images/about/profile.jpg" alt="EduExperience 講師照片" class="profile-img object-cover">
+                </div>
+                <div>
+                    <h1 class="text-4xl font-bold mb-4">關於我</h1>
+                    <h2 class="text-lg text-primary mb-4 font-medium">教育體驗設計師 / 引導講師</h2>
+                    <p class="text-medium mb-4">
+                        您好！我是一位於教育前線不斷探索的體驗設計師。我相信「學習」不應該只有單向的知識傳授，而是能夠透過雙向互動與深度體驗，在學生的心中種下探索世界的種子。
+                    </p>
+                    <p class="text-medium mb-4">
+                        大學時期我曾參與偏鄉教育服務，看見了資源落差與孩子眼中的光芒，這成為了我投身教育的初衷。畢業後，我致力於將設計思考與體驗教育相結合，為不同的學校、非營利組織設計出獨一無二的營隊與工作坊。
+                    </p>
+                    <p class="text-medium mb-6">
+                        我的使命是陪伴年輕世代在做中學的過程中，找回對學習的熱愛，並認識最真實的自己。
+                    </p>
+                    <a href="contact.html" class="btn btn-primary">與我合作交流</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light">
+        <div class="container">
+            <h2 class="section-title slide-in">我的教學理念</h2>
+            <p class="section-subtitle slide-in">深刻影響我設計每一場活動的核心價值觀</p>
+            <div class="grid-3 mt-8">
+                <div class="card p-6 slide-in">
+                    <div class="text-4xl text-primary mb-4">🎯</div>
+                    <h3 class="font-bold text-lg mb-2">以學生為中心</h3>
+                    <p class="text-medium text-sm">每個孩子都有不同的步調，我們不僅傳遞知識，更是搭起腳手架，引導學生主動發問與解決問題。</p>
+                </div>
+                <div class="card p-6 slide-in">
+                    <div class="text-4xl text-primary mb-4">👐</div>
+                    <h3 class="font-bold text-lg mb-2">體驗式學習</h3>
+                    <p class="text-medium text-sm">聽過會忘記，看過會記得，做過才能真正理解。透過遊戲化設計與情境模擬，讓知識內化成為經驗。</p>
+                </div>
+                <div class="card p-6 slide-in">
+                    <div class="text-4xl text-primary mb-4">🌱</div>
+                    <h3 class="font-bold text-lg mb-2">陪伴與賦能</h3>
+                    <p class="text-medium text-sm">創造一個安全、允許犯錯的環境，讓學生在跌倒中學習復原力，培養他們將所學帶入日常生活的自信。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-social">
+                <a href="#">IG</a>
+                <a href="#">Be</a>
+            </div>
+            <p class="footer-copy">© 2026 EduExperience. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
